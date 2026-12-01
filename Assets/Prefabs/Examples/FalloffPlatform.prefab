@@ -188,6 +188,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6672b214852d14218be768a1337dc53d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  forceToAdd: {x: 0, y: 0, z: 0}
   consoleLog: 0
 --- !u!54 &7652182546954319575
 Rigidbody:
@@ -225,9 +226,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2247046664144640195}
+  - component: {fileID: 5050033197434032427}
   m_Layer: 0
   m_Name: FalloffPlatform
-  m_TagString: Untagged
+  m_TagString: Falling Platform
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -251,6 +253,19 @@ Transform:
   - {fileID: 6007173645728166352}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5050033197434032427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4244232434885437544}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6620ca506a3e54baea4d4fc1d4542d43, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectDestroyer
+  consoleLog: 0
 --- !u!1 &4428199410543995109
 GameObject:
   m_ObjectHideFlags: 0
@@ -295,7 +310,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ba1166a801d264e94857db1c451187a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  timeToWait: 5
+  timeToWait: 3
   timedEvent:
     m_PersistentCalls:
       m_Calls:
@@ -409,7 +424,9 @@ MonoBehaviour:
   triggerableByObject: 0
   triggerableByTaggedObject: 0
   objectTag: 
+  limitNumberOfUses: 0
   numberOfUses: 1
+  requiredEnabled: []
   drawTriggerArea: 0
   drawTriggerLines: 0
   triggerAreaColor: {r: 0, g: 1, b: 0, a: 0.5}
@@ -461,7 +478,7 @@ Transform:
   m_GameObject: {fileID: 6866750487592947566}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 100, y: 0, z: 0}
+  m_LocalPosition: {x: -100, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -607,7 +624,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7634310713446399234, guid: 0dce7d3aa9aae4577842cbb7260ddfaa, type: 3}
       propertyPath: m_text
-      value: 5
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7634310713446399234, guid: 0dce7d3aa9aae4577842cbb7260ddfaa, type: 3}
       propertyPath: m_fontSize

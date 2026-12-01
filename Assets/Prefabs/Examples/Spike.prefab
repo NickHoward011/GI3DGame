@@ -64,10 +64,12 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 04279a6ade1bf40aea2e4ecd9dcf87ca, type: 2}
+  - {fileID: 2100000, guid: c78b37c8c6d39c44d977274a991fd5af, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -85,9 +87,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!64 &2303734862813251302
 MeshCollider:
@@ -142,18 +146,13 @@ MonoBehaviour:
     triggerExitEvent:
       m_PersistentCalls:
         m_Calls: []
-  triggeringObjectEvents:
-    triggeringObjectEnterEvent:
-      m_PersistentCalls:
-        m_Calls: []
-    triggeringObjectExitEvent:
-      m_PersistentCalls:
-        m_Calls: []
   triggerableByPlayer: 1
   triggerableByObject: 0
   triggerableByTaggedObject: 0
   objectTag: 
-  destroyAfterTrigger: 0
+  limitNumberOfUses: 0
+  numberOfUses: 1
+  requiredEnabled: []
   drawTriggerArea: 1
   drawTriggerLines: 1
   triggerAreaColor: {r: 0, g: 1, b: 0, a: 0.5}
