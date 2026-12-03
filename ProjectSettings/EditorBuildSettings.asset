@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/UiScenes/TitleScreen.unity
     guid: ce3f852853f994bf5836effaab3dfe0b
   - enabled: 1
+    path: Assets/Scenes/Level 1.unity
+    guid: 35310d65eb016b74cacd5f46eb9074d0
+  - enabled: 1
     path: Assets/Scenes/UiScenes/WinScreen.unity
     guid: ca24066a358f64121aa08929e28f3586
   m_configObjects:
